@@ -152,6 +152,44 @@ Every item Nova said was documented or saved in this project, with its exact hom
 
 ---
 
+## Links given in this chat
+
+Every link Tanya was given or asked for during this project, with what it is. Kept here so no link lives only in chat scrollback.
+
+**The project itself**
+
+- AgentTune catalog (the JSON the Space was built from): https://agent-tune.com/resources/catalog.json
+- Upstream AgentTune repo: https://github.com/bernardjhuang/agenttune — starred by Tanya (confirmed 2026-12-18, see Starring)
+- Tanya's fork: https://github.com/TDProServices/agenttune
+- This register's pull request: https://github.com/TDProServices/agenttune/pull/1
+
+**Prompts saved in Prompt & Skill Library**
+
+- Prompt folder pull request (originals, adaptations, bases, roster): https://github.com/TDProServices/prompt-skill-library/pull/62
+- Its issue: https://github.com/TDProServices/prompt-skill-library/issues/61
+- Real screen reader test issue: https://github.com/TDProServices/prompt-skill-library/issues/63
+- Guide-text licensing issue (the keeper; #65 was its duplicate and is closed): https://github.com/TDProServices/prompt-skill-library/issues/64
+
+**The three original prompt sources**
+
+- Code Island — CSS prompt library: https://www.codeisland.it/guides/prompt-library/
+- The Best Superintelligence — senior-engineer code review (JavaScript base): https://thebestsuperintelligence.io/skills/code-review
+- The Best Superintelligence — Claude Code homepage prompts (HTML base): https://thebestsuperintelligence.io/models/best-ai-prompts-claude-code-improve-homepage
+
+**The five base prompt sources**
+
+- QAPractices — WCAG accessibility audit prompt: https://qapractices.com/prompts/ai-accessibility-audit-prompt/
+- QAPractices — security code review prompt: https://qapractices.com/prompts/ai-prompt-review-code-security/
+- Think With Prompt — open-source license compliance review: https://www.thinkwithprompt.com/prompts/review-open-source-licenses-in-our-software-for-compliance-risk
+- The Best Prompt For — UX audit (heuristic review) prompt: https://thebestpromptfor.com/web-design/ux-audit/
+- AI-Native Engineers — publish / deploy project prompt: https://ai-native-engineers.com/en/project/publish/
+
+**The register's template**
+
+- Lockstep decision log template (the template this register was adapted from): https://www.getlockstep.dev/blog/decision-log-template — its template record is saved at `templates/decision-log-lockstep.md` in https://github.com/TDProServices/prompt-skill-library (pull request https://github.com/TDProServices/prompt-skill-library/pull/68)
+
+---
+
 ## Core files
 
 Nova's own living files, all in `~/` on Nova's computer. These must be kept current in the same pass as any change they record — this section is the checklist for keeping them from going stale.
