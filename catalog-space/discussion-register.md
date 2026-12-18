@@ -59,7 +59,7 @@ The current state of the AgentTune Catalog Space discussion, grouped by topic. T
   - Catalog facts (titles, links, dates, counts) may be used, with attribution to AgentTune / agent-tune.com kept visible.
   - Fetching their guide text (.md) live from agent-tune.com at view time is fine; keep the source line visible.
   - Guide text is NOT to be copied into our repo: no licence for the guide text was found. The upstream repo's MIT licence covers its code and its 43 tuning templates — not the guides, not the catalog as a set, and not the test questions. The earlier idea of snapshotting the .md files into the repo is therefore out, unless AgentTune gives permission.
-  - This display-vs-copy rule is tracked in a Prompt & Skill Library issue: https://github.com/TDProServices/prompt-skill-library/issues/65
+  - This display-vs-copy rule is tracked in a Prompt & Skill Library issue: https://github.com/TDProServices/prompt-skill-library/issues/64 (a duplicate of the same item was filed as issue #65 and closed as a duplicate of #64 on 2026-12-18; #64 is the keeper).
   - Sending upstream (https://github.com/bernardjhuang/agenttune) a copy of our Space as a pull request was raised and is **undecided** — if it is ever pursued, the licensing position above must be addressed first.
   - If tests are added later: IPIP is public domain; OEJTS and ODAT are noncommercial-only; OEPS and ECR-R stay out until permission is on file.
   - Before any public page, the `catalog-space/` folder needs its own LICENSE (covering our code only), THIRD_PARTY_NOTICES.md, and ATTRIBUTION.md.
@@ -92,11 +92,11 @@ The current state of the AgentTune Catalog Space discussion, grouped by topic. T
 
 ## 6. Starring
 
-- **Status:** Open — Tanya's tap only
+- **Status:** Decided — the star below is done
 - **Decided:**
   - Nova cannot star a repo: the GitHub connector's tool list has no star action. Nova must say so plainly when asked, and must not try to star through a browser sign-in instead. (A browser attempt was made once, 2026-12-18, reached a GitHub sign-in page, entered nothing, and was closed at Tanya's direction.)
   - Reference-repo rule (draft): star = we used it as a reference, or a thank-you bookmark; fork = we will build on it, or we need our own preserved copy; do both when we use its code or data substantially.
-- **Still open:** starring https://github.com/bernardjhuang/agenttune is still outstanding as Tanya's own tap (repo link, for when she is already signed in — not a standing nag).
+- **Done:** Tanya has starred https://github.com/bernardjhuang/agenttune — confirmed by Tanya on 2026-12-18. Nothing outstanding on this topic.
 
 ## 7. Server / full-stack question
 
@@ -143,7 +143,7 @@ Every item Nova said was documented or saved in this project, with its exact hom
 | Expert roster | Same repo, same branch | `prompts/agenttune-code-review/experts-roster.md` | Same PR #62 — hand-written draft until script-generated (see the script requirement) |
 | Verification script, first version | Same repo, same branch | `prompts/agenttune-code-review/scripts/verify-originals.py` | Same PR #62 |
 | Prompt folder index / rights note | Same repo, same branch | `prompts/agenttune-code-review/README.md` | Same PR #62 |
-| Guide-text licensing tracking | GitHub — TDProServices/prompt-skill-library | Issue | https://github.com/TDProServices/prompt-skill-library/issues/65 |
+| Guide-text licensing tracking | GitHub — TDProServices/prompt-skill-library | Issue | https://github.com/TDProServices/prompt-skill-library/issues/64 (issue #65 was a duplicate of this item and is closed as its duplicate) |
 | The 7 expert review reports | The 7 review chats (finished Markdown files, in chat only so far) | Chat names: "AgentTune Space — CSS Review", "— JavaScript Review", "— HTML Review", "— Accessibility Review", "— Security Review", "— GitHub Pages Review", "— Licensing Review" | NOT in GitHub yet — each is written ready to land at `catalog-space/reviews/` in TDProServices/agenttune with the upload decision |
 | This discussion register | GitHub — TDProServices/agenttune, branch `nova/catalog-space-discussion-register` | `catalog-space/discussion-register.md` | Pull request link is in the PR itself; note: Issues are disabled in this fork, so no issue could be opened here first (GitHub returned that error on 2026-12-18) |
 | Local staging copies (working copies, not the record) | Nova's computer | `~/workspace/agenttune-code-review-prompts/`, `~/workspace/agenttune-base-prompts/`, `~/workspace/agenttune-discussion-register/` | Local only — GitHub is the record |
@@ -174,7 +174,7 @@ Nova's own living files, all in `~/` on Nova's computer. These must be kept curr
 2. Licensing files for `catalog-space/` — Licensing, topic 3.
 3. Security numeric-cleanup check before any rebuild from a refreshed catalog — Reviews & experts, topic 4.
 4. Real screen reader test before any public launch — Reviews & experts, topic 4.
-5. Star bernardjhuang/agenttune — Tanya's tap, Starring, topic 6.
+5. ~~Star bernardjhuang/agenttune~~ — done: Tanya confirmed on 2026-12-18 that she has starred it. Starring, topic 6.
 6. Muse full-stack Space: how it works and cost — answer owed, topic 7.
 7. Final home + manifest decision — Where things live, topic 9.
 8. Roster / manifest generator script + live word-for-word verification (GitHub Actions route) — script requirement, above. First metadata-only version saved; the rest is open.
